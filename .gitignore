@@ -1,0 +1,10 @@
+keys/
+tools/
+__pycache__/
+*.pyc
+.callproof/
+*.password
+.env*
+# local-only working notes, not part of the public repo
+STATUS*.md
+submission/
